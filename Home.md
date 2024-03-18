@@ -9,6 +9,9 @@ this is the slice of the system for open shift or other platforms as a service p
 you give a slice, you want different users different projects to have only part of this environment and not everything so you contain a project or an application to an amount of memory an amount of CPU time this was achieved with C GROUPS, which what an everybody uses in the Linux world for that. Then you need a level of separation of resources because you are in the same environment so things like networking the application wants to have possibly an IP address give the illusion to the application that it is running on the server this was achieved with name spaces,
 
 what is name space?
+If in my container if I'm route does not mean I'm route in other container in the host. Is just about hiding global resources 
+
+security aspect of it:
 
 Resources:
 https://www.youtube.com/watch?v=r1bDp3L57Sw
