@@ -1,5 +1,10 @@
-In an interview given to Jetstack, Alex Drahon Prior an EMEA Cloud Architect, RedHat, he talks about prior to Docker there were really no containers to package your app. He further mentions that prior to Docker, "there was Open Shift, it is platform as a service solution designed for enterprises that wanted to deploy or build a pass in their internal infrastructure similar to Roku. Past projects have been designed around the developer experience with the idea that you choose components most of the time is going to be languages, framework, back-end databases sometimes messaging frameworks these were the requirements for the app. Then you bring your code and your data and you run that on a slice of a server that's the general idea." (Meetupvideo, 2015)
+In an interview given to Jetstack, Alex Drahon, an EMEA Cloud Architect, RedHat, talks about how there were no containers to package your app before Docker. He further mentions that before Docker, "there was Open Shift, it is a platform as a service solution designed for enterprises that wanted to deploy or build a pass in their internal infrastructure similar to Roku. Past projects have been designed around the developer experience with the idea that you choose components most of the time is going to be languages, framework, back-end databases sometimes messaging frameworks these were the requirements for the app. Then you bring your code and your data and you run that on a slice of a server that's the general idea." (Meetupvideo, 2015)
 
+You don't need to worry about managing that stuff you take your slice, and you check your requirement to push your code and that's it.
+
+this is the slice of the system for open shift or other platforms as a service projects was a container, kind of a container, at the time they build it there was not anything like docker. Even alexa was ready for that. They implemented it based on several tech that were available in the linux world. it was a unique order of people that work with that. Is not really one piece of tech is several things. first is the 
+
+### containment for a resource point of view 
 
 Resources:
 https://www.youtube.com/watch?v=r1bDp3L57Sw
