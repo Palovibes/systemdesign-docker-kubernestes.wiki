@@ -2,9 +2,13 @@ In an interview given to Jetstack, Alex Drahon, an EMEA Cloud Architect, RedHat,
 
 You don't need to worry about managing that stuff you take your slice, and you check your requirement to push your code and that's it.
 
-this is the slice of the system for open shift or other platforms as a service projects was a container, kind of a container, at the time they build it there was not anything like docker. Even alexa was ready for that. They implemented it based on several tech that were available in the linux world. it was a unique order of people that work with that. Is not really one piece of tech is several things. first is the 
+this is the slice of the system for open shift or other platforms as a service projects was a container, kind of a container, at the time they build it there was not anything like docker. Even alexa was ready for that. They implemented it based on several tech that were available in the Linux world. it was a unique order of people that work with that. Is not really one piece of tech is several things. first is the 
 
 ### containment for a resource point of view 
+
+you give a slice, you want different users different projects to have only part of this environment and not everything so you contain a project or an application to an amount of memory an amount of CPU time this was achieved with C GROUPS, which what an everybody uses in the Linux world for that. Then you need a level of separation of resources because you are in the same environment so things like networking the application wants to have possibly an IP address give the illusion to the application that it is running on the server this was achieved with name spaces,
+
+what is name space?
 
 Resources:
 https://www.youtube.com/watch?v=r1bDp3L57Sw
