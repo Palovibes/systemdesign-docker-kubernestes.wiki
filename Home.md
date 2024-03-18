@@ -1,0 +1,5 @@
+In an interview given to Jetstaack, Alex Drahon Prior an EMEA Cloud Architect, RedHat, he talks about prior to Docker there were really no containers to package your app. He further mentions that prior to Docker, "there was Open Shift, it is platform as a service solution designed for enterprises that wanted to deploy or build a pass in their internal infrastructure similar to Roku. Past projects have been designed around the developer experience with the idea that you choose components most of the time is going to be languages, framework, back-end databases sometimes messaging frameworks these were the requirements for the app. Then you bring your code and your data and you run that on a slice of a server that's the general idea." (Meetupvideo, 2015)
+
+
+Resources:
+https://www.youtube.com/watch?v=r1bDp3L57Sw
