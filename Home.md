@@ -12,6 +12,24 @@ what is name space?
 If in my container if I'm route does not mean I'm route in other container in the host. Is just about hiding global resources 
 
 security aspect of it:
+you don't want the container to be able to take over the host and get privileges in other containers and so on.
 
+these were the 3 things that made openshift a container based solution.
+1 using c groups for resources 
+2 using namespace for resource id and aliasing 
+3 using Linux for security and containment 
+
+The idea was that openshift was evolving maturing waiting for alexi to be the future standard container solution for linux that they could drop that they were building themselves and just use Alexi. 
+
+But down the road alexi faced docker as an open source tech. The interest and adoption was very rapid. the linux and rail teams and the open shift team were interested in containers. even customers were interested. the curiosity and adoption testing it looking at it was very fast and it really took off. where people started contributing and so on , 
+
+
+from an open shift pov which was the project mostly interested in container and redi it did cover some similar to docker but with a different 
+one fo the things as the layered image format. When it appeared it was a brilliant idea, the containers were based on something you can move around. Containers were some kind of run time thing, where you run your stuff, but with layer image format you have something which is the object you're going to run with the kind of package of everything but also docker has the idea of workflow which is you have these images you can build on top of them same abstraction in open shift where you are saying oh this is cartridge porstgres SQL PHP cartridge or compnen t or whatever but with a kira implementation in the sense that all this in docker is an image you can build and change the totality is.
+
+in that sense the workflow was a strong opinion not just saying oh these are container good runtime thing to slice a server into multiple environments and also good for resources management and give a small part of environment to developers and they are going to use libraries. You are going to have these images and you can take and build on top off and redistribute potentially this is the workflow very opininated. It gave you an id of how you would do stuff. Odl school linux developers said this is not new but this the point it does not always have to be new. the openshift team switched to docker for their next gen. 
+
+
+their own format for doing stuff like components if I want to deploy python framework in my app I get it as a requirement this is something that was packaged in a way specific to openshift but with docker you take an IMAGE you can have images from vendors, dynamic a defacto standard. The comes K8s, it was like player 3 has entered the game. Everyone was not expecting. they were working on orchestration especially orchestration of containers across multiple hosts and the issues that come with it. Similar to docker but faster bc k8s gained adoption faster than docker. How was it adopted there other options. developers it was not easy these developers were working on things.6 months and they had to kill it because k8 came around. Now openshift is based on K8 and docker, etc. No there is a defacto standard of how containeraztion will look like. 
 Resources:
 https://www.youtube.com/watch?v=r1bDp3L57Sw
