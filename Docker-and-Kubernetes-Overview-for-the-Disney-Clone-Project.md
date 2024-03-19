@@ -4,6 +4,9 @@
 
 Docker is an innovative platform that has revolutionized the way we develop, deploy, and run applications. By containerizing applications into standalone images, Docker ensures consistent operation across any environment. This containerization encapsulates an application with its own operating environment, all the necessary dependencies, and libraries. For our Disney clone project, this means we can build our application and its environment once, then run it anywhere—from a developer's local machine to a cloud-based cluster—without the "it works on my machine" hassle.
 
+
+![image](https://github.com/Palovibes/systemdesign-docker-kubernestes/assets/44214154/43d613e0-71cf-4f62-b7e4-257ce0001b9d)
+
 ## Kubernetes (K8s) 
 
 Kubernetes is a powerful orchestration system designed to manage containerized applications across a cluster of machines. It provides tools for deploying applications, scaling them as needed, managing changes to existing containerized applications, and optimizing the use of underlying hardware beneath your containers. In the Disney clone project, Kubernetes can ensure that our website is resilient, scales according to the number of visitors, and self-heals in case of any downtime, providing a robust and reliable platform for our users.
